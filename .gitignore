@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Data & ML models
+*.csv
+*.pkl
+*.joblib
+*.h5
+
+# Executables & archives
+*.exe
+*.zip
+
+# Logs
+*.log
